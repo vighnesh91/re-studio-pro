@@ -1,0 +1,48 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+build/
+.cache/
+*.local
+
+# WebAssembly & Compiler Artifacts
+target/
+*.wasm.map
+pkg/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Reverse Engineering Samples & Project Files (Avoid committing large binaries)
+*.reproj
+*.apk
+*.aab
+*.ipa
+*.dex
+*.exe
+*.dll
+*.so
+*.dylib
+*.elf
+*.bin
+
+# Disk Images (Forensic Triage test files)
+*.qcow2
+*.vhd
+*.vhdx
+*.vmdk
+*.dmg
+*.wim
+*.iso
+*.raw
+*.img
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
